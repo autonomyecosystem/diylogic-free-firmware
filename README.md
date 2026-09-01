@@ -13,6 +13,7 @@
 
 <p align="center">
   <a href="https://diylogic.it/inizia/"><img alt="Provalo dal browser" src="https://img.shields.io/badge/PROVALO_DAL_BROWSER-171717?style=for-the-badge"></a>
+  <a href="https://play.google.com/store/apps/details?id=it.diylogic.installer"><img alt="DIYLOGIC Installer per Android" src="https://img.shields.io/badge/INSTALLER_ANDROID-3DDC84?style=for-the-badge&logo=googleplay&logoColor=171717"></a>
   <a href="https://diylogic.it"><img alt="Scopri DIYLOGIC" src="https://img.shields.io/badge/SCOPRI_DIYLOGIC-277A62?style=for-the-badge"></a>
   <a href="https://github.com/autonomyecosystem/diylogic-free-firmware/releases/latest"><img alt="Ultima release" src="https://img.shields.io/github/v/release/autonomyecosystem/diylogic-free-firmware?style=for-the-badge&label=RELEASE&color=E66A1A"></a>
 </p>
@@ -48,6 +49,21 @@ Il percorso consigliato non richiede di installare tool di sviluppo:
 Il flasher ufficiale seleziona le parti corrette e ne verifica l'integrità. I
 file della [release GitHub](https://github.com/autonomyecosystem/diylogic-free-firmware/releases/latest)
 sono destinati anche a installazioni manuali e procedure offline.
+
+## Installa da Android
+
+**[DIYLOGIC Installer](https://play.google.com/store/apps/details?id=it.diylogic.installer)**
+è l'app Android ufficiale per installare il firmware con un telefono, un cavo
+dati USB-C e una connessione OTG. L'app riconosce la scheda, scarica il manifest
+dal servizio DIYLOGIC, verifica gli SHA-256 e scrive tutte le partizioni del
+target corretto senza richiedere strumenti di sviluppo.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=it.diylogic.installer"><img alt="Scarica DIYLOGIC Installer da Google Play" src="https://img.shields.io/badge/SCARICA_DA_GOOGLE_PLAY-171717?style=for-the-badge&logo=googleplay&logoColor=white"></a>
+</p>
+
+Google Play è l'unico canale ufficiale di distribuzione dell'app. Non installare
+APK ricevuti tramite chat, email o siti di terze parti.
 
 ## Cosa puoi costruire
 
@@ -152,8 +168,10 @@ automation controller.** Learn devices, build IF/THEN scenarios, expose data
 over Modbus TCP and manage everything from the embedded WebUI.
 
 The fastest way to start is the guided browser installer at
-**[diylogic.it/inizia](https://diylogic.it/inizia/)**. Advanced users can find
-complete offline flashing packages and SHA-256 checksums in the
+**[diylogic.it/inizia](https://diylogic.it/inizia/)**. On Android, use the
+official **[DIYLOGIC Installer on Google Play](https://play.google.com/store/apps/details?id=it.diylogic.installer)**
+with a USB-C data cable and USB OTG. Advanced users can find complete offline
+flashing packages and SHA-256 checksums in the
 **[latest GitHub release](https://github.com/autonomyecosystem/diylogic-free-firmware/releases/latest)**.
 
 This is the official public binary distribution for the FREE edition. Source
