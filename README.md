@@ -28,9 +28,9 @@
 ---
 
 DIYLOGIC FREE porta su schede **ESP32** ed **ESP32-S3** una WebUI completa,
-un motore di scenari e un gateway RF 433 MHz. Il controllo resta vicino ai
-dispositivi: le automazioni vengono eseguite localmente anche quando Internet
-non è disponibile.
+un motore di scenari e un livello hardware configurabile. Il controllo resta
+vicino ai dispositivi: le automazioni vengono eseguite localmente anche quando
+Internet non è disponibile.
 
 Questo repository contiene la distribuzione binaria pubblica ufficiale. Il
 firmware sorgente e le edizioni commerciali non fanno parte di questo
@@ -82,7 +82,12 @@ Sono inclusi:
 - meteo e automazioni crepuscolari;
 - captive portal e provisioning Improv seriale;
 - WebUI integrata, credenziali protette su flash e recovery della configurazione;
-- configurazione dei GPIO RF dedicata all'edizione FREE.
+- preset `generic-custom` per schede con GPIO liberi;
+- pannello **Hardware e I/O** con uscite, ingressi, I²C, PCF8574/PCF8574A,
+  DS3231, OneWire/DS18B20 e contatore impulsi;
+- sezione **Impostazioni RF** separata, con validazione dei GPIO e stato sicuro
+  delle uscite al riavvio. Le funzioni e i relativi parametri restano
+  disabilitati finché non vengono abilitati esplicitamente.
 
 Guarda i dispositivi già testati nella pagina
 **[Compatibilità RF 433](https://diylogic.it/compatibilita-rf433/)** e scopri
@@ -95,9 +100,28 @@ altri esempi su **[diylogic.it](https://diylogic.it)**.
 | `diylogic-free-esp32` | ESP32 classico | `generic-esp32` | `diylogic-free-esp32.bin` |
 | `diylogic-free-esp32s3` | ESP32-S3 | `generic-esp32s3` | `diylogic-free-esp32s3.bin` |
 
-I profili generici permettono di configurare RX, TX e, quando utili, i GPIO di
-alimentazione e massa logica del ricevitore RF. Verifica sempre pinout,
-tensione e compatibilità della tua scheda prima del collegamento.
+I profili generici usano il preset `generic-custom`: permettono di configurare
+RF RX/TX, GPIO di alimentazione e massa logica, ingressi e uscite locali,
+OneWire, impulsi e periferiche I²C. Il selettore dei preset e' disponibile in
+**Hardware e I/O**; per una scheda non presente nel catalogo usare soltanto
+`generic-custom` e verificare sempre pinout, tensione e compatibilità prima del
+collegamento. I preset commerciali e le schede candidate non sono inclusi in
+questa distribuzione FREE.
+
+## Hardware e I/O
+
+Apri **Impostazioni → Hardware e I/O** per scegliere il preset della scheda.
+Con `generic-custom` puoi abilitare separatamente:
+
+- GPIO output e input, con fino a due canali locali;
+- bus I²C con scanner e dispositivi PCF8574, PCF8574A e DS3231;
+- OneWire/DS18B20 e un ingresso per il conteggio impulsi/frequenza;
+- impostazioni RF RX/TX, massa e alimentazione logica.
+
+Il firmware valida target, duplicati, pin riservati, direzione elettrica,
+polarità e tensione prima di applicare la configurazione. Le uscite vengono
+portate allo stato inattivo durante l'avvio. Dopo aver abilitato una funzione,
+compaiono solo i parametri pertinenti; le altre periferiche restano inattive.
 
 ## Release corrente
 
@@ -163,9 +187,10 @@ Supporto: [support@diylogic.it](mailto:support@diylogic.it) · Sicurezza:
 
 ## English
 
-**DIYLOGIC FREE turns an ESP32 or ESP32-S3 into a local-first RF 433 MHz and
-automation controller.** Learn devices, build IF/THEN scenarios, expose data
-over Modbus TCP and manage everything from the embedded WebUI.
+**DIYLOGIC FREE turns an ESP32 or ESP32-S3 into a local-first hardware,
+RF 433 MHz and automation controller.** Learn devices, build IF/THEN
+scenarios, expose data over Modbus TCP and manage everything from the embedded
+WebUI.
 
 The fastest way to start is the guided browser installer at
 **[diylogic.it/inizia](https://diylogic.it/inizia/)**. On Android, use the
@@ -174,5 +199,18 @@ with a USB-C data cable and USB OTG. Advanced users can find complete offline
 flashing packages and SHA-256 checksums in the
 **[latest GitHub release](https://github.com/autonomyecosystem/diylogic-free-firmware/releases/latest)**.
 
-This is the official public binary distribution for the FREE edition. Source
-code and commercial-edition firmware are not included.
+This is the official public binary distribution for the FREE edition. It
+contains only the two target-specific FREE packages shown above. Source code,
+LICENSED firmware, HOME and INDUSTRIAL tiers, signing material and customer
+data are kept in the private source repository.
+
+### Hardware and I/O
+
+Open **Settings → Hardware and I/O** to select a board preset. The
+`generic-custom` preset supports independent GPIO inputs and outputs, I²C with
+PCF8574/PCF8574A and DS3231, OneWire/DS18B20, pulse counting, and RF RX/TX
+settings. Controls appear only after their function is enabled. The firmware
+validates target, duplicate and reserved pins, electrical direction,
+polarity, and voltage before applying changes, and initializes outputs in their
+inactive state. Use `generic-custom` for boards not listed in the catalog and
+check the board pinout and voltage before wiring it.
