@@ -1,15 +1,21 @@
 {
   "manifest_schema": 1,
-  "firmware_version": "1.01",
-  "build_id": "084502afa4ae",
+  "firmware_version": "1.02",
+  "build_id": "952e96a9d077",
+  "artifact_id": "diylogic-free-esp32s3",
+  "firmware_family": "free",
+  "supported_tiers": [
+    "free"
+  ],
   "edition": "free",
   "tier": 0,
   "target": "esp32s3",
   "profile_id": "generic-esp32s3",
+  "transition_from": "diylogic-free-esp32s3",
   "artifact": "diylogic-free-esp32s3.bin",
   "url": "diylogic-free-esp32s3/diylogic-free-esp32s3.bin",
-  "size": 1358800,
-  "sha256": "4a95cee6ef75f223ca4b14e00c454ebbda1c428c5a9719646d1baaaa7320399e",
+  "size": 1395344,
+  "sha256": "afff12810b49d9a52173649f8bb08911fdd21639893d66b7bb843c6eb229623f",
   "release_channel": "stable",
   "configuration_schema": 61,
   "minimum_compatible_version": "0.99",
@@ -18,8 +24,8 @@
     {
       "path": "bootloader.bin",
       "offset": 0,
-      "size": 20000,
-      "sha256": "773e35b18622a7be13e6198f3e41ccc52f7bc02266a7e6140df0f7cc83c451b2"
+      "size": 20144,
+      "sha256": "060c76bd1d3098156857eea735672a0901ac8a7e7f2ca94b7660efa2b9da9f50"
     },
     {
       "path": "partitions.bin",
@@ -36,8 +42,8 @@
     {
       "path": "diylogic-free-esp32s3.bin",
       "offset": 65536,
-      "size": 1358800,
-      "sha256": "4a95cee6ef75f223ca4b14e00c454ebbda1c428c5a9719646d1baaaa7320399e"
+      "size": 1395344,
+      "sha256": "afff12810b49d9a52173649f8bb08911fdd21639893d66b7bb843c6eb229623f"
     }
   ]
 }

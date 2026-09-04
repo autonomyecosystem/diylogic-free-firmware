@@ -1,15 +1,21 @@
 {
   "manifest_schema": 1,
-  "firmware_version": "1.01",
-  "build_id": "084502afa4ae",
+  "firmware_version": "1.02",
+  "build_id": "952e96a9d077",
+  "artifact_id": "diylogic-free-esp32",
+  "firmware_family": "free",
+  "supported_tiers": [
+    "free"
+  ],
   "edition": "free",
   "tier": 0,
   "target": "esp32",
   "profile_id": "generic-esp32",
+  "transition_from": "diylogic-free-esp32",
   "artifact": "diylogic-free-esp32.bin",
   "url": "diylogic-free-esp32/diylogic-free-esp32.bin",
-  "size": 1399360,
-  "sha256": "ea350af2cac1c206c273b14ef7482fa4f513db4cde2310757f1374c4302efcbe",
+  "size": 1432912,
+  "sha256": "8f53d56ec0abde8968a75dea85d811b7b25029f6f4412d488c9a863df5d8e092",
   "release_channel": "stable",
   "configuration_schema": 61,
   "minimum_compatible_version": "0.99",
@@ -18,8 +24,8 @@
     {
       "path": "bootloader.bin",
       "offset": 4096,
-      "size": 26112,
-      "sha256": "ba839420087efc54565046b216eb3247bbec02c4031195baa0f0f3575357d366"
+      "size": 26256,
+      "sha256": "a5e9011f1f14155ee52eab4d2200abfd895fa76ad2f8474d0c97bcd5f3c59fbd"
     },
     {
       "path": "partitions.bin",
@@ -36,8 +42,8 @@
     {
       "path": "diylogic-free-esp32.bin",
       "offset": 65536,
-      "size": 1399360,
-      "sha256": "ea350af2cac1c206c273b14ef7482fa4f513db4cde2310757f1374c4302efcbe"
+      "size": 1432912,
+      "sha256": "8f53d56ec0abde8968a75dea85d811b7b25029f6f4412d488c9a863df5d8e092"
     }
   ]
 }
