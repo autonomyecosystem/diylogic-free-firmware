@@ -132,12 +132,13 @@ compaiono solo i parametri pertinenti; le altre periferiche restano inattive.
 
 | Target | Dimensione app | SHA-256 application binary |
 | --- | ---: | --- |
-| ESP32 | 1,338,256 B | `72b4eb9ec57af48740814ce51ed443743f49dd65890c9ed8960d6b000092c656` |
-| ESP32-S3 | 1,352,944 B | `476960b5f77d3b0518703f83f095141e6da74f92bc6360511064d14eda87c99c` |
+| ESP32 | 1,338,256 B | `3a2015333329bf9e91d1eccb3317b3df62adcc406a14dda76b37cbd280e7f119` |
+| ESP32-S3 | 1,352,944 B | `e0dd9a482666d55a781128c56287aae1918b0d305ae60b5bd0394b23c7223e13` |
 
 I manifest nei due pacchetti sono la fonte degli offset, delle dimensioni e
 degli SHA-256 di tutte le parti. Il tag GitHub `v1.03` viene creato da ACC dopo
-la chiusura automatica delle prove di rilascio e la verifica del commit sorgente.
+la chiusura automatica delle prove di rilascio e la verifica del commit sorgente
+`4e50cd89e398`.
 
 Consulta le **[note della versione 1.03](release-notes/v1.03.md)** oppure vai
 direttamente ai **[download GitHub](https://github.com/autonomyecosystem/diylogic-free-firmware/releases/latest)**.
