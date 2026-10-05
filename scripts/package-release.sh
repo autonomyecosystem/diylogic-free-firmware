@@ -15,21 +15,24 @@ case "$OUTPUT" in
 esac
 
 mkdir -p "$OUTPUT"
-STAGE="$(mktemp -d /tmp/diylogic-free-release.XXXXXX)"
+STAGE="$(mktemp -d /tmp/diylogic-universal-release.XXXXXX)"
 trap 'rm -rf -- "$STAGE"' EXIT
 
-for target in diylogic-free-esp32 diylogic-free-esp32s3; do
+for target in diylogic-esp32 diylogic-esp32s3; do
   target_dir="$ROOT/$target"
   manifest="$target_dir/manifest.json"
-  chip_target="${target#diylogic-free-}"
+  chip_target="${target#diylogic-}"
 
   jq -e \
     --arg version "$VERSION" \
     --arg target "$chip_target" \
+    --arg artifact "$target.bin" \
     '.firmware_version == $version and
-     .edition == "free" and
-     .tier == 0 and
+     .firmware_family == "universal" and
+     .artifact_kind == "universal" and
      .target == $target and
+     .artifact == $artifact and
+     (.supported_tiers | sort) == ["free", "home", "industrial"] and
      .release_channel == "stable"' \
     "$manifest" >/dev/null
 

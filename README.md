@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<h1 align="center">DIYLOGIC FREE Firmware</h1>
+<h1 align="center">DIYLOGIC Universal Firmware</h1>
 
 <p align="center">
   <strong>Trasforma un ESP32 in un controller locale per RF 433 MHz e automazioni.</strong><br>
@@ -27,14 +27,15 @@
 
 ---
 
-DIYLOGIC FREE porta su schede **ESP32** ed **ESP32-S3** una WebUI completa,
+DIYLOGIC porta su schede **ESP32** ed **ESP32-S3** una WebUI completa,
 un motore di scenari e un livello hardware configurabile. Il controllo resta
 vicino ai dispositivi: le automazioni vengono eseguite localmente anche quando
 Internet non è disponibile.
 
-Questo repository contiene la distribuzione binaria pubblica ufficiale. Il
-firmware sorgente e le edizioni commerciali non fanno parte di questo
-repository.
+Questo repository contiene la distribuzione binaria pubblica ufficiale. Per
+ogni famiglia ESP32 viene pubblicato un solo BIN universale; il profilo firmato
+seleziona a runtime le capacità FREE, HOME o INDUSTRIAL. Il firmware sorgente,
+le chiavi e le prove di rilascio restano nel repository privato.
 
 ## Inizia dal browser
 
@@ -43,12 +44,13 @@ Il percorso consigliato non richiede di installare tool di sviluppo:
 1. collega una scheda ESP32 o ESP32-S3 via USB;
 2. apri **[diylogic.it/inizia](https://diylogic.it/inizia/)** con un browser
    compatibile;
-3. scegli il profilo corretto e avvia l'installazione guidata;
+3. scegli la scheda e avvia l'installazione guidata;
 4. configura il Wi-Fi dal portale DIYLOGIC e apri la WebUI nella rete locale.
 
 Il flasher ufficiale seleziona le parti corrette e ne verifica l'integrità. I
 file della [release GitHub](https://github.com/autonomyecosystem/diylogic-free-firmware/releases/latest)
-sono destinati anche a installazioni manuali e procedure offline.
+sono destinati anche a installazioni manuali e procedure offline. GitHub,
+landing e app ricevono gli stessi due artefatti dalla pipeline ACC.
 
 ## Installa da Android
 
@@ -95,18 +97,19 @@ altri esempi su **[diylogic.it](https://diylogic.it)**.
 
 ## Schede supportate
 
-| Pacchetto | Target | Profilo | Application binary |
+| Pacchetto | Target | Profili runtime | Application binary |
 | --- | --- | --- | --- |
-| `diylogic-free-esp32` | ESP32 classico | `generic-esp32` | `diylogic-free-esp32.bin` |
-| `diylogic-free-esp32s3` | ESP32-S3 | `generic-esp32s3` | `diylogic-free-esp32s3.bin` |
+| `diylogic-esp32` | ESP32 classico | FREE, HOME, INDUSTRIAL | `diylogic-esp32.bin` |
+| `diylogic-esp32s3` | ESP32-S3 | FREE, HOME, INDUSTRIAL | `diylogic-esp32s3.bin` |
 
-I profili generici usano il preset `generic-custom`: permettono di configurare
+Il BIN universale contiene la matrice dei profili e usa il preset
+`generic-custom` per l'hardware non catalogato: permette di configurare
 RF RX/TX, GPIO di alimentazione e massa logica, ingressi e uscite locali,
 OneWire, impulsi e periferiche I²C. Il selettore dei preset e' disponibile in
 **Hardware e I/O**; per una scheda non presente nel catalogo usare soltanto
 `generic-custom` e verificare sempre pinout, tensione e compatibilità prima del
-collegamento. I preset commerciali e le schede candidate non sono inclusi in
-questa distribuzione FREE.
+collegamento. Il profilo firmato abilita solo le funzioni previste dal proprio
+entitlement.
 
 ## Hardware e I/O
 
@@ -125,20 +128,19 @@ compaiono solo i parametri pertinenti; le altre periferiche restano inattive.
 
 ## Release corrente
 
-**Firmware 1.01 · build `084502afa4ae` · canale stable**
+**Firmware 1.03 · matrice universale · candidate ACC**
 
 | Target | Dimensione app | SHA-256 application binary |
 | --- | ---: | --- |
-| ESP32 | 1,399,360 B | `ea350af2cac1c206c273b14ef7482fa4f513db4cde2310757f1374c4302efcbe` |
-| ESP32-S3 | 1,358,800 B | `4a95cee6ef75f223ca4b14e00c454ebbda1c428c5a9719646d1baaaa7320399e` |
+| ESP32 | 1,338,256 B | `72b4eb9ec57af48740814ce51ed443743f49dd65890c9ed8960d6b000092c656` |
+| ESP32-S3 | 1,352,944 B | `476960b5f77d3b0518703f83f095141e6da74f92bc6360511064d14eda87c99c` |
 
-La release `v1.01` deriva dal commit sorgente
-`084502afa4aeb8c7bca5cfe983c26ddb6cab16e2`. Entrambi gli artefatti hanno
-superato i gate di build, manifest, dimensione e sicurezza previsti dalla
-procedura di rilascio e sono legati a checklist firmate.
+I manifest nei due pacchetti sono la fonte degli offset, delle dimensioni e
+degli SHA-256 di tutte le parti. Il tag GitHub `v1.03` viene creato da ACC dopo
+la chiusura automatica delle prove di rilascio e la verifica del commit sorgente.
 
-Consulta le **[note della versione 1.01](release-notes/v1.01.md)** oppure vai
-direttamente ai **[download](https://github.com/autonomyecosystem/diylogic-free-firmware/releases/tag/v1.01)**.
+Consulta le **[note della versione 1.03](release-notes/v1.03.md)** oppure vai
+direttamente ai **[download GitHub](https://github.com/autonomyecosystem/diylogic-free-firmware/releases/latest)**.
 
 ## Flash manuale
 
@@ -173,11 +175,11 @@ sha256sum -c SHA256SUMS.txt
 
 DIYLOGIC è firmware/software: non include schede, sensori o moduli radio.
 
-## Oltre FREE
+## Profili runtime
 
-FREE è il punto di partenza per sperimentare su hardware generico. Per un
-gateway domestico con profilo hardware dedicato o per integrazioni di impianto,
-scopri **[DIYLOGIC Home RF Gateway](https://diylogic.it/home-rf-gateway/)** e
+Lo stesso BIN può essere installato su hardware compatibile e ricevere il
+profilo firmato previsto dal dispositivo: `FREE`, `HOME` o `INDUSTRIAL`. Per
+schede e integrazioni supportate consulta **[DIYLOGIC Home RF Gateway](https://diylogic.it/home-rf-gateway/)** e
 **[Industrial Family A2](https://diylogic.it/industrial-family-a2/)**.
 
 Supporto: [support@diylogic.it](mailto:support@diylogic.it) · Sicurezza:
@@ -187,7 +189,7 @@ Supporto: [support@diylogic.it](mailto:support@diylogic.it) · Sicurezza:
 
 ## English
 
-**DIYLOGIC FREE turns an ESP32 or ESP32-S3 into a local-first hardware,
+**DIYLOGIC Universal Firmware turns an ESP32 or ESP32-S3 into a local-first hardware,
 RF 433 MHz and automation controller.** Learn devices, build IF/THEN
 scenarios, expose data over Modbus TCP and manage everything from the embedded
 WebUI.
@@ -199,10 +201,11 @@ with a USB-C data cable and USB OTG. Advanced users can find complete offline
 flashing packages and SHA-256 checksums in the
 **[latest GitHub release](https://github.com/autonomyecosystem/diylogic-free-firmware/releases/latest)**.
 
-This is the official public binary distribution for the FREE edition. It
-contains only the two target-specific FREE packages shown above. Source code,
-LICENSED firmware, HOME and INDUSTRIAL tiers, signing material and customer
-data are kept in the private source repository.
+This is the official public binary distribution. It contains one universal
+package per target, with FREE, HOME and INDUSTRIAL runtime profiles selected by
+signed entitlement. Source code, signing material and customer data are kept in
+the private source repository. GitHub releases, the browser landing and the
+Android installer consume the same manifest and hashes.
 
 ### Hardware and I/O
 

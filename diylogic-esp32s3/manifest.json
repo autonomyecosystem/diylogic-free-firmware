@@ -1,0 +1,69 @@
+{
+  "manifest_schema": 1,
+  "firmware_version": "1.03",
+  "build_id": "f1a21ef3f474-dirty",
+  "artifact_id": "diylogic-esp32s3",
+  "firmware_family": "universal",
+  "artifact_kind": "universal",
+  "supported_tiers": [
+    "free",
+    "home",
+    "industrial"
+  ],
+  "profiles": [
+    "generic-esp32s3",
+    "home-s3-supermini"
+  ],
+  "profile_tier_matrix": {
+    "generic-esp32s3": [
+      "free"
+    ],
+    "home-s3-supermini": [
+      "home"
+    ]
+  },
+  "legacy_artifact_ids": [
+    "diylogic-free-esp32s3",
+    "diylogic-licensed-esp32s3",
+    "diylogic-home-s3-supermini"
+  ],
+  "edition": "home",
+  "tier": 1,
+  "target": "esp32s3",
+  "profile_id": "home-s3-supermini",
+  "transition_from": "diylogic-home-s3-supermini",
+  "artifact": "diylogic-esp32s3.bin",
+  "url": "diylogic-esp32s3/diylogic-esp32s3.bin",
+  "size": 1352944,
+  "sha256": "476960b5f77d3b0518703f83f095141e6da74f92bc6360511064d14eda87c99c",
+  "release_channel": "stable",
+  "configuration_schema": 61,
+  "minimum_compatible_version": "0.99",
+  "allow_downgrade": false,
+  "flash_parts": [
+    {
+      "path": "bootloader.bin",
+      "offset": 0,
+      "size": 20144,
+      "sha256": "060c76bd1d3098156857eea735672a0901ac8a7e7f2ca94b7660efa2b9da9f50"
+    },
+    {
+      "path": "partitions.bin",
+      "offset": 32768,
+      "size": 3072,
+      "sha256": "09895782fe37d957b3cc27ddef5c4c2df03b010e03044c3845a4e6848800b876"
+    },
+    {
+      "path": "ota_data_initial.bin",
+      "offset": 57344,
+      "size": 8192,
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+      "path": "diylogic-esp32s3.bin",
+      "offset": 65536,
+      "size": 1352944,
+      "sha256": "476960b5f77d3b0518703f83f095141e6da74f92bc6360511064d14eda87c99c"
+    }
+  ]
+}
