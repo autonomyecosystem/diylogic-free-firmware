@@ -1,7 +1,7 @@
 {
   "manifest_schema": 1,
   "firmware_version": "1.03",
-  "build_id": "4e50cd89e398",
+  "build_id": "dd774eed44cc",
   "artifact_id": "diylogic-esp32",
   "firmware_family": "universal",
   "artifact_kind": "universal",
@@ -35,7 +35,7 @@
   "artifact": "diylogic-esp32.bin",
   "url": "diylogic-esp32/diylogic-esp32.bin",
   "size": 1338256,
-  "sha256": "3a2015333329bf9e91d1eccb3317b3df62adcc406a14dda76b37cbd280e7f119",
+  "sha256": "ad0953ad4c0f8a55d67b7761f095e5f1f4846b23c58a666bc2c6fcc9c178d34f",
   "release_channel": "stable",
   "configuration_schema": 61,
   "minimum_compatible_version": "0.99",
@@ -63,7 +63,7 @@
       "path": "diylogic-esp32.bin",
       "offset": 65536,
       "size": 1338256,
-      "sha256": "3a2015333329bf9e91d1eccb3317b3df62adcc406a14dda76b37cbd280e7f119"
+      "sha256": "ad0953ad4c0f8a55d67b7761f095e5f1f4846b23c58a666bc2c6fcc9c178d34f"
     }
   ]
 }

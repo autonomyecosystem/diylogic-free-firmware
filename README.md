@@ -128,17 +128,17 @@ compaiono solo i parametri pertinenti; le altre periferiche restano inattive.
 
 ## Release corrente
 
-**Firmware 1.03 · matrice universale · candidate ACC**
+**Firmware 1.03 · matrice universale · build pronta per distribuzione ACC**
 
 | Target | Dimensione app | SHA-256 application binary |
 | --- | ---: | --- |
-| ESP32 | 1,338,256 B | `3a2015333329bf9e91d1eccb3317b3df62adcc406a14dda76b37cbd280e7f119` |
-| ESP32-S3 | 1,352,944 B | `e0dd9a482666d55a781128c56287aae1918b0d305ae60b5bd0394b23c7223e13` |
+| ESP32 | 1,338,256 B | `ad0953ad4c0f8a55d67b7761f095e5f1f4846b23c58a666bc2c6fcc9c178d34f` |
+| ESP32-S3 | 1,352,944 B | `7ced38c55c4a6534017689a3ef5eeab141ca7febc8cbe69d3553187ec1584233` |
 
 I manifest nei due pacchetti sono la fonte degli offset, delle dimensioni e
 degli SHA-256 di tutte le parti. Il tag GitHub `v1.03` viene creato da ACC dopo
 la chiusura automatica delle prove di rilascio e la verifica del commit sorgente
-`4e50cd89e398`.
+`dd774eed44cc`.
 
 Consulta le **[note della versione 1.03](release-notes/v1.03.md)** oppure vai
 direttamente ai **[download GitHub](https://github.com/autonomyecosystem/diylogic-free-firmware/releases/latest)**.
