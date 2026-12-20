@@ -1,7 +1,7 @@
 {
   "manifest_schema": 1,
-  "firmware_version": "1.03",
-  "build_id": "dd774eed44cc",
+  "firmware_version": "1.07",
+  "build_id": "fb7cb5fedefd",
   "artifact_id": "diylogic-esp32s3",
   "firmware_family": "universal",
   "artifact_kind": "universal",
@@ -33,9 +33,9 @@
   "profile_id": "home-s3-supermini",
   "transition_from": "diylogic-home-s3-supermini",
   "artifact": "diylogic-esp32s3.bin",
-  "url": "diylogic-esp32s3/diylogic-esp32s3.bin",
-  "size": 1352944,
-  "sha256": "7ced38c55c4a6534017689a3ef5eeab141ca7febc8cbe69d3553187ec1584233",
+  "url": "https://github.com/autonomyecosystem/diylogic-free-firmware/releases/download/v1.07/diylogic-esp32s3-v1.07.bin",
+  "size": 1344784,
+  "sha256": "8668a1caedf006d065a7dc8374ccbf6f24a722cf1e0a4b39e7ca7f800093ae65",
   "release_channel": "stable",
   "configuration_schema": 61,
   "minimum_compatible_version": "0.99",
@@ -62,8 +62,9 @@
     {
       "path": "diylogic-esp32s3.bin",
       "offset": 65536,
-      "size": 1352944,
-      "sha256": "7ced38c55c4a6534017689a3ef5eeab141ca7febc8cbe69d3553187ec1584233"
+      "size": 1344784,
+      "sha256": "8668a1caedf006d065a7dc8374ccbf6f24a722cf1e0a4b39e7ca7f800093ae65"
     }
-  ]
+  ],
+  "package_url": "https://github.com/autonomyecosystem/diylogic-free-firmware/releases/download/v1.07/diylogic-esp32s3-v1.07.zip"
 }

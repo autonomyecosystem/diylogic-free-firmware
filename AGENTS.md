@@ -1,14 +1,18 @@
 # DIYLOGIC Universal Firmware — distribuzione
 
-Repository pubblico dei due artefatti universali DIYLOGIC. Non introdurre
-sorgenti, segreti o copie aggiuntive per singoli tier: ogni famiglia ESP32 ha
-un solo BIN e il profilo runtime viene scelto dall'entitlement firmato.
+Repository pubblico della distribuzione universale DIYLOGIC. I file binari
+(`.bin`, `.zip`, `SHA256SUMS.txt`) vivono esclusivamente nelle GitHub Releases;
+il tree Git contiene solo manifest, `README.md` e `release-notes/` sincronizzati
+da `AutonomyControlCenter/autonomy/scripts/release_github.py`.
 
-- Conservare layout per board/versione e nomi consumati da sito e installer.
-- Ogni binario deve provenire dal workflow governato, avere SHA-256 e metadati coerenti.
+- Non committare file `.bin`, sorgenti, segreti o copie per singoli tier: ogni
+  famiglia ESP32 ha un solo BIN universale e il profilo runtime dipende
+  dall'entitlement firmato.
+- Conservare `catalog-manifest.json`, `diylogic-esp32/manifest.json` e
+  `diylogic-esp32s3/manifest.json` coerenti con l'ultima GitHub Release.
 - Non sostituire manualmente un artefatto pubblicato; preparare una nuova versione.
-- Controllare che nessun file sensibile o build intermedia entri nel diff.
 - Publish/tag/push sono azioni esplicite e gated da ACC.
 
-Verifica: hash dei file, struttura/catalogo, `git diff --check`, `git status --short`.
-Fatti condivisi: `../../AutonomyControlCenter/docs/FACTS.md`.
+Verifica: hash nei manifest vs `FACTS.md`, assenza di `.bin` nel tree,
+`git diff --check`, `git status --short`.
+Fatti condivisi: [FACTS.md](../../AutonomyControlCenter/docs/FACTS.md).

@@ -128,20 +128,23 @@ compaiono solo i parametri pertinenti; le altre periferiche restano inattive.
 
 ## Release corrente
 
-**Firmware 1.03 · matrice universale · build pronta per distribuzione ACC**
+<!-- ACC_RELEASE_START -->
+**Firmware 1.07 · matrice universale · build `fb7cb5fedefd`**
 
 | Target | Dimensione app | SHA-256 application binary |
 | --- | ---: | --- |
-| ESP32 | 1,338,256 B | `ad0953ad4c0f8a55d67b7761f095e5f1f4846b23c58a666bc2c6fcc9c178d34f` |
-| ESP32-S3 | 1,352,944 B | `7ced38c55c4a6534017689a3ef5eeab141ca7febc8cbe69d3553187ec1584233` |
+| ESP32 | 1,329,424 B | `f1cfd40478c6b104a99cc5d0a607371d53496296f1a2a82c0f68f76391ae299d` |
+| ESP32-S3 | 1,344,784 B | `8668a1caedf006d065a7dc8374ccbf6f24a722cf1e0a4b39e7ca7f800093ae65` |
 
-I manifest nei due pacchetti sono la fonte degli offset, delle dimensioni e
-degli SHA-256 di tutte le parti. Il tag GitHub `v1.03` viene creato da ACC dopo
-la chiusura automatica delle prove di rilascio e la verifica del commit sorgente
-`dd774eed44cc`.
+I file binari (`.bin`, pacchetti `.zip` completi e `SHA256SUMS.txt`) sono
+pubblicati esclusivamente nelle
+**[GitHub Releases](https://github.com/autonomyecosystem/diylogic-free-firmware/releases/tag/v1.07)**
+(il tree Git conserva solo manifest, note e documentazione sincronizzati da
+ACC). Il tag `v1.07` corrisponde al commit sorgente `fb7cb5fedefd`.
 
-Consulta le **[note della versione 1.03](release-notes/v1.03.md)** oppure vai
+Consulta le **[note della versione 1.07](release-notes/v1.07.md)** oppure vai
 direttamente ai **[download GitHub](https://github.com/autonomyecosystem/diylogic-free-firmware/releases/latest)**.
+<!-- ACC_RELEASE_END -->
 
 ## Flash manuale
 
