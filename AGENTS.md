@@ -1,6 +1,9 @@
 # DIYLOGIC Universal Firmware — distribuzione
 
-Repository pubblico della distribuzione universale DIYLOGIC. I file binari
+Repository pubblico della distribuzione universale DIYLOGIC 1.x (attualmente
+1.07). **Decisione del founder (27/12/2026):** questo repository andrà
+**archiviato** al passaggio in produzione alla linea 2.0 (che distribuisce
+pacchetti firmati per scheda su Cloudflare R2 via `cloudflare.deploy`). I file binari
 (`.bin`, `.zip`, `SHA256SUMS.txt`) vivono esclusivamente nelle GitHub Releases;
 il tree Git contiene solo manifest, `README.md` e `release-notes/` sincronizzati
 da `AutonomyControlCenter/autonomy/scripts/release_github.py`.
